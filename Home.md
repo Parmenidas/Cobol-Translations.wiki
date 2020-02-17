@@ -1,5 +1,5 @@
 Welcome to the Cobol-Translations wiki!
 
-Here is a listing of the notes and their main topics. 
+Here is a listing of the notes and their main topic(s). 
 1. Cobol data types, functions and divisions
 2. More on functions in cobol
